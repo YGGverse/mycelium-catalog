@@ -33,6 +33,10 @@ Ashburn, Virginia — Oracle Cloud — QUIC-only — Metered — Best-effort sup
 
 * `[505:6847:c778:61a1:5c6d:e802:d291:8191]:4244` - see also [PR#386](https://github.com/Revertron/Alfis/pull/386)
 
+## Fediverse
+
+* `http://[505:6847:c778:61a1::2be]` - PeerTube
+
 ## FTP
 
 * `ftp://[505:6847:c778:61a1:5c6d:e802:d291:8191]`
